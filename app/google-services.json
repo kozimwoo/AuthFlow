@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "772493471670",
+    "project_id": "authflow-6f7d0",
+    "storage_bucket": "authflow-6f7d0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:772493471670:android:3806008401f0561cca5b17",
+        "android_client_info": {
+          "package_name": "com.hades.authflow"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDonNO5pdTb1Uk4aQLwbuneh9OrKWH5z34"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
